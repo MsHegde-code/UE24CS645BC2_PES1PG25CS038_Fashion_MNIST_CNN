@@ -1,4 +1,4 @@
-##### About the project
+### About the project
 
 
 
@@ -23,13 +23,13 @@ This CNN model is built using the **tensorflow** tool which is more powerful in 
 
 
 
-##### Steps to Run the project
+### Steps to Run the project
 
-Download and upload the Python Notebook (.ipynb) file to your google colab or Jupyter Notebook
 
-Choose the runtime type (and select GPU/T4 GPU for even faster training)
 
-Click on **Run All** cells to run this project
+1. Download and upload the Python Notebook (.ipynb) file to your google colab or Jupyter Notebook
+2. Choose the runtime type (and select GPU/T4 GPU for even faster training)
+3. Click on **Run All** cells to run this project
 
 
 
